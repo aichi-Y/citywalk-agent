@@ -755,5 +755,141 @@
     "artist": "景点实景",
     "file": "lvrou_huoshao_cz_6.jpg",
     "city": "沧州"
+  },
+  "qingdongling": {
+    "name": "清东陵",
+    "source": "搜狗图片检索（清东陵实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "qingdongling_6.jpg",
+    "city": "唐山"
+  },
+  "tangshan_earthquake": {
+    "name": "唐山地震遗址纪念公园",
+    "source": "搜狗图片检索（唐山地震遗址纪念公园实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "tangshan_earthquake_4.jpg",
+    "city": "唐山"
+  },
+  "nanhu_park_ts": {
+    "name": "唐山南湖公园",
+    "source": "搜狗图片检索（唐山南湖公园实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "nanhu_park_ts_9.jpg",
+    "city": "唐山"
+  },
+  "luanzhou_oldtown": {
+    "name": "滦州古城",
+    "source": "搜狗图片检索（滦州古城实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "luanzhou_oldtown_2.jpg",
+    "city": "唐山"
+  },
+  "tangshan_museum": {
+    "name": "唐山博物馆",
+    "source": "搜狗图片检索（唐山博物馆实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "tangshan_museum_9.jpg",
+    "city": "唐山"
+  },
+  "yuetuo_island": {
+    "name": "月坨岛",
+    "source": "搜狗图片检索（月坨岛实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "yuetuo_island_9.jpg",
+    "city": "唐山"
+  },
+  "puti_island": {
+    "name": "菩提岛",
+    "source": "搜狗图片检索（菩提岛实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "puti_island_11.jpg",
+    "city": "唐山"
+  },
+  "caofeidian_wetland": {
+    "name": "曹妃甸湿地",
+    "source": "搜狗图片检索（曹妃甸湿地实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "caofeidian_wetland_3.jpg",
+    "city": "唐山"
+  },
+  "xifengkou": {
+    "name": "喜峰口长城·水下长城",
+    "source": "搜狗图片检索（喜峰口长城·水下长城实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "xifengkou_2.jpg",
+    "city": "唐山"
+  },
+  "dachengshan": {
+    "name": "大城山公园",
+    "source": "搜狗图片检索（大城山公园实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "dachengshan_7.jpg",
+    "city": "唐山"
+  },
+  "lida_zhao": {
+    "name": "李大钊故居",
+    "source": "搜狗图片检索（李大钊故居实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "lida_zhao_3.jpg",
+    "city": "唐山"
+  },
+  "qingshanguan": {
+    "name": "青山关长城",
+    "source": "搜狗图片检索（青山关长城实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "qingshanguan_10.jpg",
+    "city": "唐山"
+  },
+  "tangshan_ceramic": {
+    "name": "唐山陶瓷博物馆",
+    "source": "搜狗图片检索（唐山陶瓷博物馆实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "tangshan_ceramic_7.jpg",
+    "city": "唐山"
+  },
+  "kailuan_mine": {
+    "name": "开滦国家矿山公园",
+    "source": "搜狗图片检索（开滦国家矿山公园实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "kailuan_mine_7.jpg",
+    "city": "唐山"
+  },
+  "matang": {
+    "name": "唐山麻糖",
+    "source": "搜狗图片检索（唐山麻糖实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "matang_9.jpg",
+    "city": "唐山"
+  },
+  "qizi_shaobing": {
+    "name": "棋子烧饼",
+    "source": "搜狗图片检索（棋子烧饼实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "qizi_shaobing_8.jpg",
+    "city": "唐山"
+  },
+  "tangshan_gezha": {
+    "name": "唐山饹馇",
+    "source": "搜狗图片检索（唐山饹馇实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "tangshan_gezha_2.jpg",
+    "city": "唐山"
   }
 }
