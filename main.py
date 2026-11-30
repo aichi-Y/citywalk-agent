@@ -302,7 +302,7 @@ def build_user_input(
     return base
 
 
-BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "承德", "沧州", "唐山", "遵化", "滦州", "衡水", "武强", "冀州", "深州", "正定", "河北")
+BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "承德", "沧州", "唐山", "遵化", "滦州", "衡水", "武强", "冀州", "深州", "邢台", "临城", "内丘", "正定", "河北")
 CITY_TOKENS = tuple(BASE_CITY_TOKENS)
 
 
@@ -445,6 +445,11 @@ for _c, _keys in {
             "wuqiang_nianhua wuqiang_yearprint zhouwo_music hengshui_museum "
             "jingzhou_pagoda jizhou_oldtown hengshui_neihua laobaigan "
             "shenzhou_peach wuyi_kouwan raoyang_doufunao",
+    "邢台": "kongshan_cave xingtai_canyon tianhe_mountain yunmeng_mountain "
+            "qiannanyu bianque_temple dahuoquan_park kaiyuan_temple_xt "
+            "xingtai_museum guoshoujing_memorial jiulongxia zijin_mountain "
+            "xingyao_museum xingtai_chestnut weixian_pear juluk_apricot "
+            "xingtai_walnut xingtai_shaobing",
 }.items():
     for _k in _keys.split():
         SPOT_CITY[_k] = _c
@@ -579,6 +584,25 @@ SPOT_ALIAS = {
     "shenzhou_peach": ["深州蜜桃", "蜜桃", "深州桃"],
     "wuyi_kouwan": ["武邑扣碗", "扣碗", "武邑扣碗宴"],
     "raoyang_doufunao": ["饶阳豆腐脑", "豆腐脑"],
+    # 邢台
+    "kongshan_cave": ["崆山白云洞", "白云洞", "临城白云洞", "崆山白云洞景区"],
+    "xingtai_canyon": ["邢台大峡谷", "大峡谷", "邢台太行大峡谷"],
+    "tianhe_mountain": ["天河山", "中国爱情山", "爱情山", "邢台天河山"],
+    "yunmeng_mountain": ["云梦山", "邢台云梦山", "鬼谷山"],
+    "qiannanyu": ["前南峪", "前南峪村", "抗大旧址"],
+    "bianque_temple": ["扁鹊庙", "内丘扁鹊庙", "扁鹊祠", "医祖庙"],
+    "dahuoquan_park": ["达活泉公园", "达活泉", "邢台达活泉"],
+    "kaiyuan_temple_xt": ["邢台开元寺", "开元寺", "顺德府开元寺"],
+    "xingtai_museum": ["邢台博物馆", "邢台市博物馆"],
+    "guoshoujing_memorial": ["郭守敬纪念馆", "郭守敬故居", "郭守敬纪念园"],
+    "jiulongxia": ["九龙峡", "邢台九龙峡", "九龙峡景区"],
+    "zijin_mountain": ["紫金山", "邢台紫金山", "紫金山景区"],
+    "xingyao_museum": ["邢窑博物馆", "邢窑遗址", "邢窑遗址博物馆", "邢窑"],
+    "xingtai_chestnut": ["邢台板栗", "板栗", "太行板栗"],
+    "weixian_pear": ["威县雪梨", "雪梨", "威县梨", "宁晋雪梨"],
+    "juluk_apricot": ["巨鹿串枝红杏", "串枝红杏", "巨鹿红杏", "红杏"],
+    "xingtai_walnut": ["邢台薄皮核桃", "薄皮核桃", "核桃"],
+    "xingtai_shaobing": ["邢台烧饼", "烧饼", "邢台锅盔", "锅盔"],
 }
 
 
@@ -869,7 +893,7 @@ with st.sidebar:
     city = st.text_input(
         "目标城市",
         "天津",
-        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 / 承德 / 沧州 / 唐山 / 衡水 有预置景点池与实拍图，出图更快；"
+        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 / 承德 / 沧州 / 唐山 / 衡水 / 邢台 有预置景点池与实拍图，出图更快；"
              "其他城市（西安、成都、杭州…）会自动检索当地景点后再规划。",
     )
     days = st.slider("出行天数", 1, MAX_DAYS, 2)
@@ -1164,6 +1188,11 @@ SPARE_SPOTS = {
         "衡水湖", "衡水湖湿地", "衡水湖鸟岛", "衡水湖荷花", "宝云寺",
         "武强年画博物馆", "武强木版年画", "周窝音乐小镇", "衡水市博物馆",
         "景州塔", "冀州古城", "衡水内画", "衡水老白干", "深州蜜桃",
+    ],
+    "邢台": [
+        "崆山白云洞", "邢台大峡谷", "天河山", "云梦山", "前南峪",
+        "扁鹊庙", "达活泉公园", "邢台开元寺", "邢台博物馆", "郭守敬纪念馆",
+        "九龙峡", "紫金山", "邢窑博物馆", "邢台板栗", "威县雪梨",
     ],
 }
 
