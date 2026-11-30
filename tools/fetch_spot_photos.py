@@ -127,6 +127,20 @@ SPOTS = [
     ("shuangta_shan", "双塔山", None, None, "双塔山 承德"),
     ("chengde_xingrenlu", "承德杏仁露", None, None, "杏仁露 承德"),
     ("pingquan_yangtang", "平泉羊汤", None, None, "羊汤 承德"),
+    # ---------- 沧州 ----------
+    ("tielion", "沧州铁狮子", "沧州铁狮子", None, "沧州铁狮子 镇海吼"),
+    ("wuqiao", "吴桥杂技大世界", "吴桥杂技大世界", None, "吴桥杂技大世界"),
+    ("grand_canal", "京杭大运河沧州段", None, None, "沧州 京杭大运河"),
+    ("nandagang", "南大港湿地", None, None, "南大港湿地"),
+    ("hejian_fu", "河间府署", None, None, "河间府署"),
+    ("ji_xiaolan", "纪晓岚文化园", None, None, "沧州 纪晓岚文化园"),
+    ("cangzhou_museum", "沧州博物馆", None, None, "沧州博物馆"),
+    ("qingzhen_si", "清真北大寺", None, None, "沧州 清真北大寺"),
+    ("huanghua_port", "黄骅港", None, None, "黄骅港"),
+    ("dan_qiao", "献县单桥", None, None, "献县 单桥 石桥"),
+    ("baiyangdian", "任丘白洋淀", None, None, "任丘 白洋淀"),
+    ("huoguoji", "沧州火锅鸡", None, None, "沧州火锅鸡"),
+    ("lvrou_huoshao_cz", "河间驴肉火烧", None, None, "河间驴肉火烧"),
 ]
 
 BAD = ("map", "karte", "mapa", "logo", "diagram", "plan_", "stamp", "coin",
