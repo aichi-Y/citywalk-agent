@@ -1019,5 +1019,149 @@
     "artist": "景点实景",
     "file": "raoyang_doufunao_1.jpg",
     "city": "衡水"
+  },
+  "kongshan_cave": {
+    "name": "崆山白云洞",
+    "source": "搜狗图片检索（崆山白云洞实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "kongshan_cave_3.jpg",
+    "city": "邢台"
+  },
+  "xingtai_canyon": {
+    "name": "邢台大峡谷",
+    "source": "搜狗图片检索（邢台大峡谷实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "xingtai_canyon_10.jpg",
+    "city": "邢台"
+  },
+  "tianhe_mountain": {
+    "name": "天河山",
+    "source": "搜狗图片检索（天河山实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "tianhe_mountain_3.jpg",
+    "city": "邢台"
+  },
+  "yunmeng_mountain": {
+    "name": "云梦山",
+    "source": "搜狗图片检索（云梦山实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "yunmeng_mountain_0.jpg",
+    "city": "邢台"
+  },
+  "qiannanyu": {
+    "name": "前南峪",
+    "source": "搜狗图片检索（前南峪实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "qiannanyu_1.jpg",
+    "city": "邢台"
+  },
+  "bianque_temple": {
+    "name": "扁鹊庙",
+    "source": "搜狗图片检索（扁鹊庙实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "bianque_temple_0.jpg",
+    "city": "邢台"
+  },
+  "dahuoquan_park": {
+    "name": "达活泉公园",
+    "source": "搜狗图片检索（达活泉公园实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "dahuoquan_park_7.jpg",
+    "city": "邢台"
+  },
+  "kaiyuan_temple_xt": {
+    "name": "邢台开元寺",
+    "source": "搜狗图片检索（邢台开元寺实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "kaiyuan_temple_xt_10.jpg",
+    "city": "邢台"
+  },
+  "xingtai_museum": {
+    "name": "邢台博物馆",
+    "source": "搜狗图片检索（邢台博物馆实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "xingtai_museum_9.jpg",
+    "city": "邢台"
+  },
+  "guoshoujing_memorial": {
+    "name": "郭守敬纪念馆",
+    "source": "搜狗图片检索（郭守敬纪念馆实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "guoshoujing_memorial_3.jpg",
+    "city": "邢台"
+  },
+  "jiulongxia": {
+    "name": "九龙峡",
+    "source": "搜狗图片检索（九龙峡实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "jiulongxia_11.jpg",
+    "city": "邢台"
+  },
+  "zijin_mountain": {
+    "name": "紫金山",
+    "source": "搜狗图片检索（紫金山实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "zijin_mountain_0.jpg",
+    "city": "邢台"
+  },
+  "xingyao_museum": {
+    "name": "邢窑博物馆",
+    "source": "搜狗图片检索（邢窑博物馆实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "xingyao_museum_0.jpg",
+    "city": "邢台"
+  },
+  "xingtai_chestnut": {
+    "name": "邢台板栗",
+    "source": "搜狗图片检索（邢台板栗实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "xingtai_chestnut_0.jpg",
+    "city": "邢台"
+  },
+  "weixian_pear": {
+    "name": "威县雪梨",
+    "source": "搜狗图片检索（威县雪梨实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "weixian_pear_11.jpg",
+    "city": "邢台"
+  },
+  "juluk_apricot": {
+    "name": "巨鹿串枝红杏",
+    "source": "搜狗图片检索（巨鹿串枝红杏实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "juluk_apricot_3.jpg",
+    "city": "邢台"
+  },
+  "xingtai_walnut": {
+    "name": "邢台薄皮核桃",
+    "source": "搜狗图片检索（邢台薄皮核桃实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "xingtai_walnut_10.jpg",
+    "city": "邢台"
+  },
+  "xingtai_shaobing": {
+    "name": "邢台烧饼",
+    "source": "搜狗图片检索（邢台烧饼实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "xingtai_shaobing_2.jpg",
+    "city": "邢台"
   }
 }
