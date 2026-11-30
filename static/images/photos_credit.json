@@ -539,5 +539,117 @@
     "page": "Wikimedia Commons",
     "title": "File:Chinese local dish.jpg",
     "license": "Wikimedia Commons（CC BY / CC BY-SA / 公有领域）"
+  },
+  "bishu_shanzhuang": {
+    "name": "避暑山庄",
+    "source": "必应图片检索（承德避暑山庄景区实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "bishu_shanzhuang_7.jpg",
+    "city": "承德"
+  },
+  "putuo_zongcheng": {
+    "name": "普陀宗乘之庙·小布达拉宫",
+    "source": "必应图片检索（普陀宗乘之庙实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "putuo_zongcheng_11.jpg",
+    "city": "承德"
+  },
+  "puning_temple": {
+    "name": "普宁寺·大佛寺",
+    "source": "必应图片检索（普宁寺实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "puning_temple_0.jpg",
+    "city": "承德"
+  },
+  "xumi_fushou": {
+    "name": "须弥福寿之庙·班禅行宫",
+    "source": "必应图片检索（须弥福寿之庙实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "xumi_fushou_11.jpg",
+    "city": "承德"
+  },
+  "waibamiao": {
+    "name": "外八庙",
+    "source": "必应图片检索（外八庙实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "waibamiao_1.jpg",
+    "city": "承德"
+  },
+  "qingchui_peak": {
+    "name": "磬锤峰·棒槌山",
+    "source": "必应图片检索（磬锤峰实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "qingchui_peak_10.jpg",
+    "city": "承德"
+  },
+  "shuangta_shan": {
+    "name": "双塔山",
+    "source": "必应图片检索（双塔山实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "shuangta_shan_6.jpg",
+    "city": "承德"
+  },
+  "rehe_spring": {
+    "name": "热河泉",
+    "source": "必应图片检索（避暑山庄热河泉实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "rehe_spring_4.jpg",
+    "city": "承德"
+  },
+  "wenjin_pavilion": {
+    "name": "文津阁",
+    "source": "必应图片检索（避暑山庄文津阁实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "wenjin_pavilion_4.jpg",
+    "city": "承德"
+  },
+  "yanyu_tower": {
+    "name": "烟雨楼",
+    "source": "必应图片检索（避暑山庄烟雨楼实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "yanyu_tower_10.jpg",
+    "city": "承德"
+  },
+  "chengde_museum": {
+    "name": "承德博物馆",
+    "source": "必应图片检索（承德博物馆实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "chengde_museum_2.jpg",
+    "city": "承德"
+  },
+  "jinshanling": {
+    "name": "金山岭长城",
+    "source": "必应图片检索（金山岭长城实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "jinshanling_0.jpg",
+    "city": "承德"
+  },
+  "chengde_xingrenlu": {
+    "name": "承德杏仁露",
+    "source": "必应图片检索（承德露露杏仁露产品图）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "chengde_xingrenlu_6.jpg",
+    "city": "承德"
+  },
+  "pingquan_yangtang": {
+    "name": "平泉羊汤",
+    "source": "必应图片检索（平泉羊汤实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "pingquan_yangtang_0.jpg",
+    "city": "承德"
   }
 }
