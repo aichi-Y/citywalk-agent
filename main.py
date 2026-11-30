@@ -302,7 +302,7 @@ def build_user_input(
     return base
 
 
-BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "承德", "正定", "河北")
+BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "承德", "沧州", "正定", "河北")
 CITY_TOKENS = tuple(BASE_CITY_TOKENS)
 
 
@@ -434,6 +434,9 @@ for _c, _keys in {
     "承德": "bishu_shanzhuang waibamiao puning_temple putuo_zongcheng xumi_fushou "
             "qingchui_peak jinshanling chengde_museum rehe_spring wenjin_pavilion "
             "yanyu_tower shuangta_shan chengde_xingrenlu pingquan_yangtang",
+    "沧州": "tielion wuqiao grand_canal nandagang hejian_fu ji_xiaolan "
+            "cangzhou_museum qingzhen_si huanghua_port dan_qiao baiyangdian "
+            "huoguoji lvrou_huoshao_cz",
 }.items():
     for _k in _keys.split():
         SPOT_CITY[_k] = _c
@@ -518,6 +521,20 @@ SPOT_ALIAS = {
     "shuangta_shan": ["双塔山", "双塔山景区"],
     "chengde_xingrenlu": ["杏仁露", "承德杏仁露", "杏仁"],
     "pingquan_yangtang": ["平泉羊汤", "羊汤", "承德羊汤"],
+    # 沧州
+    "tielion": ["沧州铁狮子", "镇海吼", "铁狮子", "沧州狮子"],
+    "wuqiao": ["吴桥杂技大世界", "吴桥杂技", "吴桥"],
+    "grand_canal": ["京杭大运河", "大运河", "运河", "沧州运河"],
+    "nandagang": ["南大港湿地", "南大港", "南大港自然保护区"],
+    "hejian_fu": ["河间府署", "河间府", "河间府衙"],
+    "ji_xiaolan": ["纪晓岚文化园", "纪晓岚故居", "纪晓岚"],
+    "cangzhou_museum": ["沧州博物馆", "沧州市博物馆"],
+    "qingzhen_si": ["清真北大寺", "北大寺", "沧州清真寺"],
+    "huanghua_port": ["黄骅港", "黄骅"],
+    "dan_qiao": ["单桥", "献县单桥", "单桥石桥"],
+    "baiyangdian": ["白洋淀", "任丘白洋淀", "华北明珠"],
+    "huoguoji": ["沧州火锅鸡", "火锅鸡"],
+    "lvrou_huoshao_cz": ["河间驴肉火烧", "驴肉火烧", "河间火烧"],
 }
 
 
@@ -808,7 +825,7 @@ with st.sidebar:
     city = st.text_input(
         "目标城市",
         "天津",
-        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 / 承德 有预置景点池与实拍图，出图更快；"
+        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 / 承德 / 沧州 有预置景点池与实拍图，出图更快；"
              "其他城市（西安、成都、杭州…）会自动检索当地景点后再规划。",
     )
     days = st.slider("出行天数", 1, MAX_DAYS, 2)
@@ -1087,6 +1104,11 @@ SPARE_SPOTS = {
         "避暑山庄", "外八庙", "普宁寺", "普陀宗乘之庙", "小布达拉宫",
         "须弥福寿之庙", "磬锤峰", "棒槌山", "金山岭长城", "承德博物馆",
         "文津阁", "烟雨楼", "热河泉", "双塔山",
+    ],
+    "沧州": [
+        "沧州铁狮子", "吴桥杂技大世界", "京杭大运河", "南大港湿地",
+        "河间府署", "纪晓岚文化园", "沧州博物馆", "清真北大寺",
+        "黄骅港", "献县单桥", "任丘白洋淀",
     ],
 }
 
