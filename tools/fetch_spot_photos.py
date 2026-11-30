@@ -159,6 +159,23 @@ SPOTS = [
     ("matang", "唐山麻糖", None, None, "唐山麻糖"),
     ("qizi_shaobing", "棋子烧饼", None, None, "棋子烧饼 唐山"),
     ("tangshan_gezha", "唐山饹馇", None, None, "唐山 饹馇"),
+    # ---------- 衡水 ----------
+    ("hengshui_lake", "衡水湖", "衡水湖", None, "衡水湖 景区"),
+    ("hsl_wetland", "衡水湖湿地", None, None, "衡水湖湿地 芦苇"),
+    ("hsl_bird_island", "衡水湖鸟岛", None, None, "衡水湖 鸟岛"),
+    ("hsl_lotus", "衡水湖荷花", None, None, "衡水湖 荷花"),
+    ("baoyun_temple", "宝云寺", None, None, "衡水 宝云寺"),
+    ("wuqiang_nianhua", "武强年画博物馆", None, None, "武强年画博物馆"),
+    ("wuqiang_yearprint", "武强木版年画", None, None, "武强木版年画"),
+    ("zhouwo_music", "周窝音乐小镇", None, None, "周窝音乐小镇 武强"),
+    ("hengshui_museum", "衡水市博物馆", None, None, "衡水市博物馆"),
+    ("jingzhou_pagoda", "景州塔", None, None, "景县 景州塔 舍利塔"),
+    ("jizhou_oldtown", "冀州古城", None, None, "冀州古城 衡水"),
+    ("hengshui_neihua", "衡水内画", None, None, "衡水内画 鼻烟壶"),
+    ("laobaigan", "衡水老白干", None, None, "衡水老白干 酒"),
+    ("shenzhou_peach", "深州蜜桃", None, None, "深州蜜桃"),
+    ("wuyi_kouwan", "武邑扣碗", None, None, "武邑扣碗"),
+    ("raoyang_doufunao", "饶阳豆腐脑", None, None, "饶阳豆腐脑"),
 ]
 
 BAD = ("map", "karte", "mapa", "logo", "diagram", "plan_", "stamp", "coin",
