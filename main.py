@@ -302,7 +302,7 @@ def build_user_input(
     return base
 
 
-BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "正定", "河北")
+BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "承德", "正定", "河北")
 CITY_TOKENS = tuple(BASE_CITY_TOKENS)
 
 
@@ -431,6 +431,9 @@ for _c, _keys in {
               "beidaihe beidaihe_sunset aranya qhd_museum zushan laohushi",
     "邯郸": "congtai guangfu xiangtangshan wahuanggong jingnianghu "
             "handan_museum xuebuqiao zhaowangcheng qibugou cizhouyao",
+    "承德": "bishu_shanzhuang waibamiao puning_temple putuo_zongcheng xumi_fushou "
+            "qingchui_peak jinshanling chengde_museum rehe_spring wenjin_pavilion "
+            "yanyu_tower shuangta_shan chengde_xingrenlu pingquan_yangtang",
 }.items():
     for _k in _keys.split():
         SPOT_CITY[_k] = _c
@@ -500,6 +503,21 @@ SPOT_ALIAS = {
                    "私房菜", "农家菜", "崩肝", "热切丸子", "老石家烧鸡饭"],
     "banmian": ["安徽牛肉板面", "牛肉面", "板面", "拽面"],
     "helemi": ["饸饹面", "饸饹", "安徽饸饹面", "牛肉饸饹面", "饸饹饸饹"],
+    # 承德
+    "bishu_shanzhuang": ["避暑山庄", "承德避暑山庄"],
+    "waibamiao": ["外八庙", "外八庙景区", "周围寺庙"],
+    "puning_temple": ["普宁寺", "大佛寺", "普宁寺大佛"],
+    "putuo_zongcheng": ["普陀宗乘之庙", "小布达拉宫", "普陀宗乘庙"],
+    "xumi_fushou": ["须弥福寿之庙", "班禅行宫", "须弥福寿庙"],
+    "qingchui_peak": ["磬锤峰", "棒槌山", "磬锤峰国家森林公园"],
+    "jinshanling": ["金山岭长城", "金山岭"],
+    "chengde_museum": ["承德博物馆", "承德市博物馆"],
+    "rehe_spring": ["热河泉", "热河"],
+    "wenjin_pavilion": ["文津阁", "文津阁藏书楼"],
+    "yanyu_tower": ["烟雨楼", "避暑山庄烟雨楼"],
+    "shuangta_shan": ["双塔山", "双塔山景区"],
+    "chengde_xingrenlu": ["杏仁露", "承德杏仁露", "杏仁"],
+    "pingquan_yangtang": ["平泉羊汤", "羊汤", "承德羊汤"],
 }
 
 
@@ -790,7 +808,7 @@ with st.sidebar:
     city = st.text_input(
         "目标城市",
         "天津",
-        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 有预置景点池与实拍图，出图更快；"
+        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 / 承德 有预置景点池与实拍图，出图更快；"
              "其他城市（西安、成都、杭州…）会自动检索当地景点后再规划。",
     )
     days = st.slider("出行天数", 1, MAX_DAYS, 2)
@@ -1064,6 +1082,11 @@ SPARE_SPOTS = {
         "丛台公园", "武灵丛台", "广府古城", "杨露禅故居", "响堂山石窟",
         "娲皇宫", "京娘湖", "邯郸博物馆", "学步桥", "赵王城遗址",
         "七步沟", "磁州窑遗址", "回车巷", "赵苑公园", "龙湖公园",
+    ],
+    "承德": [
+        "避暑山庄", "外八庙", "普宁寺", "普陀宗乘之庙", "小布达拉宫",
+        "须弥福寿之庙", "磬锤峰", "棒槌山", "金山岭长城", "承德博物馆",
+        "文津阁", "烟雨楼", "热河泉", "双塔山",
     ],
 }
 
