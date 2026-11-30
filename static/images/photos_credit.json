@@ -651,5 +651,109 @@
     "artist": "景点实景",
     "file": "pingquan_yangtang_0.jpg",
     "city": "承德"
+  },
+  "tielion": {
+    "name": "沧州铁狮子·镇海吼",
+    "source": "必应图片检索（沧州铁狮子实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "tielion_0.jpg",
+    "city": "沧州"
+  },
+  "wuqiao": {
+    "name": "吴桥杂技大世界",
+    "source": "必应图片检索（吴桥杂技大世界实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "wuqiao_8.jpg",
+    "city": "沧州"
+  },
+  "grand_canal": {
+    "name": "京杭大运河·沧州段",
+    "source": "必应图片检索（沧州大运河实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "grand_canal_0.jpg",
+    "city": "沧州"
+  },
+  "nandagang": {
+    "name": "南大港湿地",
+    "source": "必应图片检索（南大港湿地实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "nandagang_9.jpg",
+    "city": "沧州"
+  },
+  "hejian_fu": {
+    "name": "河间府署",
+    "source": "必应图片检索（河间府署实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "hejian_fu_5.jpg",
+    "city": "沧州"
+  },
+  "ji_xiaolan": {
+    "name": "纪晓岚文化园",
+    "source": "必应图片检索（纪晓岚文化园实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "ji_xiaolan_0.jpg",
+    "city": "沧州"
+  },
+  "cangzhou_museum": {
+    "name": "沧州博物馆",
+    "source": "必应图片检索（沧州博物馆实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "cangzhou_museum_6.jpg",
+    "city": "沧州"
+  },
+  "qingzhen_si": {
+    "name": "清真北大寺",
+    "source": "必应图片检索（沧州清真北大寺实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "qingzhen_si_11.jpg",
+    "city": "沧州"
+  },
+  "huanghua_port": {
+    "name": "黄骅港",
+    "source": "必应图片检索（黄骅港实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "huanghua_port_3.jpg",
+    "city": "沧州"
+  },
+  "dan_qiao": {
+    "name": "献县单桥",
+    "source": "必应图片检索（献县单桥实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "dan_qiao_8.jpg",
+    "city": "沧州"
+  },
+  "baiyangdian": {
+    "name": "白洋淀·任丘",
+    "source": "必应图片检索（白洋淀实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "baiyangdian_7.jpg",
+    "city": "沧州"
+  },
+  "huoguoji": {
+    "name": "沧州火锅鸡",
+    "source": "必应图片检索（沧州火锅鸡实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "huoguoji_5.jpg",
+    "city": "沧州"
+  },
+  "lvrou_huoshao_cz": {
+    "name": "河间驴肉火烧",
+    "source": "必应图片检索（河间驴肉火烧实景）",
+    "license": "网络公开图片（必应图片检索）",
+    "artist": "景点实景",
+    "file": "lvrou_huoshao_cz_6.jpg",
+    "city": "沧州"
   }
 }
