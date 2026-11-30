@@ -302,7 +302,7 @@ def build_user_input(
     return base
 
 
-BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "承德", "沧州", "唐山", "遵化", "滦州", "正定", "河北")
+BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "承德", "沧州", "唐山", "遵化", "滦州", "衡水", "武强", "冀州", "深州", "正定", "河北")
 CITY_TOKENS = tuple(BASE_CITY_TOKENS)
 
 
@@ -441,6 +441,10 @@ for _c, _keys in {
             "tangshan_museum yuetuo_island puti_island caofeidian_wetland "
             "xifengkou dachengshan lida_zhao qingshanguan tangshan_ceramic "
             "kailuan_mine matang qizi_shaobing tangshan_gezha",
+    "衡水": "hengshui_lake hsl_wetland hsl_bird_island hsl_lotus baoyun_temple "
+            "wuqiang_nianhua wuqiang_yearprint zhouwo_music hengshui_museum "
+            "jingzhou_pagoda jizhou_oldtown hengshui_neihua laobaigan "
+            "shenzhou_peach wuyi_kouwan raoyang_doufunao",
 }.items():
     for _k in _keys.split():
         SPOT_CITY[_k] = _c
@@ -558,6 +562,23 @@ SPOT_ALIAS = {
     "matang": ["唐山麻糖", "蜂蜜麻糖", "麻糖"],
     "qizi_shaobing": ["棋子烧饼", "唐山棋子烧饼"],
     "tangshan_gezha": ["唐山饹馇", "饹馇", "咯渣", "饹馇盒"],
+    # 衡水
+    "hengshui_lake": ["衡水湖", "衡水湖景区", "衡水湖风景区", "湖城"],
+    "hsl_wetland": ["衡水湖湿地", "衡水湿地", "湿地保护区", "芦苇荡"],
+    "hsl_bird_island": ["衡水湖鸟岛", "鸟岛", "衡水湖观鸟"],
+    "hsl_lotus": ["衡水湖荷花", "荷花淀", "衡水湖荷花淀"],
+    "baoyun_temple": ["宝云寺", "衡水宝云寺", "宝云塔"],
+    "wuqiang_nianhua": ["武强年画博物馆", "年画博物馆", "武强年画"],
+    "wuqiang_yearprint": ["武强木版年画", "木版年画", "年画"],
+    "zhouwo_music": ["周窝音乐小镇", "周窝", "音乐小镇"],
+    "hengshui_museum": ["衡水市博物馆", "衡水博物馆"],
+    "jingzhou_pagoda": ["景州塔", "景县舍利塔", "舍利塔", "景州舍利塔"],
+    "jizhou_oldtown": ["冀州古城", "古冀州", "冀州", "冀州古城墙"],
+    "hengshui_neihua": ["衡水内画", "冀派内画", "内画鼻烟壶", "鼻烟壶"],
+    "laobaigan": ["衡水老白干", "老白干", "老白干酒", "衡水老白干酒文化展览馆"],
+    "shenzhou_peach": ["深州蜜桃", "蜜桃", "深州桃"],
+    "wuyi_kouwan": ["武邑扣碗", "扣碗", "武邑扣碗宴"],
+    "raoyang_doufunao": ["饶阳豆腐脑", "豆腐脑"],
 }
 
 
@@ -848,7 +869,7 @@ with st.sidebar:
     city = st.text_input(
         "目标城市",
         "天津",
-        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 / 承德 / 沧州 / 唐山 有预置景点池与实拍图，出图更快；"
+        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 / 承德 / 沧州 / 唐山 / 衡水 有预置景点池与实拍图，出图更快；"
              "其他城市（西安、成都、杭州…）会自动检索当地景点后再规划。",
     )
     days = st.slider("出行天数", 1, MAX_DAYS, 2)
@@ -1138,6 +1159,11 @@ SPARE_SPOTS = {
         "开滦国家矿山公园", "滦州古城", "唐山博物馆", "唐山陶瓷博物馆",
         "月坨岛", "菩提岛", "曹妃甸湿地", "喜峰口长城",
         "大城山公园", "李大钊故居", "青山关长城",
+    ],
+    "衡水": [
+        "衡水湖", "衡水湖湿地", "衡水湖鸟岛", "衡水湖荷花", "宝云寺",
+        "武强年画博物馆", "武强木版年画", "周窝音乐小镇", "衡水市博物馆",
+        "景州塔", "冀州古城", "衡水内画", "衡水老白干", "深州蜜桃",
     ],
 }
 
