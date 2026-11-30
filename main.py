@@ -302,7 +302,7 @@ def build_user_input(
     return base
 
 
-BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "承德", "沧州", "正定", "河北")
+BASE_CITY_TOKENS = ("天津", "北京", "石家庄", "保定", "秦皇岛", "山海关", "北戴河", "邯郸", "承德", "沧州", "唐山", "遵化", "滦州", "正定", "河北")
 CITY_TOKENS = tuple(BASE_CITY_TOKENS)
 
 
@@ -437,6 +437,10 @@ for _c, _keys in {
     "沧州": "tielion wuqiao grand_canal nandagang hejian_fu ji_xiaolan "
             "cangzhou_museum qingzhen_si huanghua_port dan_qiao baiyangdian "
             "huoguoji lvrou_huoshao_cz",
+    "唐山": "qingdongling tangshan_earthquake nanhu_park_ts luanzhou_oldtown "
+            "tangshan_museum yuetuo_island puti_island caofeidian_wetland "
+            "xifengkou dachengshan lida_zhao qingshanguan tangshan_ceramic "
+            "kailuan_mine matang qizi_shaobing tangshan_gezha",
 }.items():
     for _k in _keys.split():
         SPOT_CITY[_k] = _c
@@ -535,6 +539,25 @@ SPOT_ALIAS = {
     "baiyangdian": ["白洋淀", "任丘白洋淀", "华北明珠"],
     "huoguoji": ["沧州火锅鸡", "火锅鸡"],
     "lvrou_huoshao_cz": ["河间驴肉火烧", "驴肉火烧", "河间火烧"],
+    # 唐山
+    "qingdongling": ["清东陵", "清东陵景区", "河北清东陵", "遵化清东陵", "东陵"],
+    "tangshan_earthquake": ["唐山地震遗址纪念公园", "地震遗址纪念公园", "唐山大地震遗址",
+                            "抗震纪念碑", "唐山抗震纪念碑", "地震纪念馆", "地震遗址"],
+    "nanhu_park_ts": ["唐山南湖", "唐山南湖公园", "南湖公园", "南湖景区", "南湖城市中央生态公园"],
+    "luanzhou_oldtown": ["滦州古城", "滦县古城", "古城滦州"],
+    "tangshan_museum": ["唐山博物馆", "唐山市博物馆"],
+    "yuetuo_island": ["月坨岛", "月坨岛景区", "乐亭月坨岛"],
+    "puti_island": ["菩提岛", "菩提岛景区", "乐亭菩提岛"],
+    "caofeidian_wetland": ["曹妃甸湿地", "曹妃甸湿地公园", "曹妃甸"],
+    "xifengkou": ["喜峰口长城", "喜峰口", "潘家口", "潘家口水库", "水下长城"],
+    "dachengshan": ["大城山公园", "大城山", "唐山大城山"],
+    "lida_zhao": ["李大钊故居", "李大钊纪念馆", "李大钊故里"],
+    "qingshanguan": ["青山关长城", "青山关", "迁西青山关"],
+    "tangshan_ceramic": ["唐山陶瓷博物馆", "中国陶瓷博物馆", "陶瓷博物馆"],
+    "kailuan_mine": ["开滦国家矿山公园", "开滦矿山公园", "开滦煤矿", "开平煤矿", "唐胥铁路", "龙号机车"],
+    "matang": ["唐山麻糖", "蜂蜜麻糖", "麻糖"],
+    "qizi_shaobing": ["棋子烧饼", "唐山棋子烧饼"],
+    "tangshan_gezha": ["唐山饹馇", "饹馇", "咯渣", "饹馇盒"],
 }
 
 
@@ -825,7 +848,7 @@ with st.sidebar:
     city = st.text_input(
         "目标城市",
         "天津",
-        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 / 承德 / 沧州 有预置景点池与实拍图，出图更快；"
+        help="全国任意城市都能输入。北京 / 天津 / 石家庄 / 保定 / 秦皇岛 / 邯郸 / 承德 / 沧州 / 唐山 有预置景点池与实拍图，出图更快；"
              "其他城市（西安、成都、杭州…）会自动检索当地景点后再规划。",
     )
     days = st.slider("出行天数", 1, MAX_DAYS, 2)
@@ -1109,6 +1132,12 @@ SPARE_SPOTS = {
         "沧州铁狮子", "吴桥杂技大世界", "京杭大运河", "南大港湿地",
         "河间府署", "纪晓岚文化园", "沧州博物馆", "清真北大寺",
         "黄骅港", "献县单桥", "任丘白洋淀",
+    ],
+    "唐山": [
+        "清东陵", "南湖公园", "唐山地震遗址纪念公园", "抗震纪念碑",
+        "开滦国家矿山公园", "滦州古城", "唐山博物馆", "唐山陶瓷博物馆",
+        "月坨岛", "菩提岛", "曹妃甸湿地", "喜峰口长城",
+        "大城山公园", "李大钊故居", "青山关长城",
     ],
 }
 
