@@ -891,5 +891,133 @@
     "artist": "景点实景",
     "file": "tangshan_gezha_2.jpg",
     "city": "唐山"
+  },
+  "hengshui_lake": {
+    "name": "衡水湖",
+    "source": "搜狗图片检索（衡水湖实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "hengshui_lake_2.jpg",
+    "city": "衡水"
+  },
+  "hsl_wetland": {
+    "name": "衡水湖湿地",
+    "source": "搜狗图片检索（衡水湖湿地实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "hsl_wetland_5.jpg",
+    "city": "衡水"
+  },
+  "hsl_bird_island": {
+    "name": "衡水湖鸟岛",
+    "source": "搜狗图片检索（衡水湖鸟岛实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "hsl_bird_island_5.jpg",
+    "city": "衡水"
+  },
+  "hsl_lotus": {
+    "name": "衡水湖荷花",
+    "source": "搜狗图片检索（衡水湖荷花实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "hsl_lotus_3.jpg",
+    "city": "衡水"
+  },
+  "baoyun_temple": {
+    "name": "宝云寺",
+    "source": "搜狗图片检索（宝云寺实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "baoyun_temple_5.jpg",
+    "city": "衡水"
+  },
+  "wuqiang_nianhua": {
+    "name": "武强年画博物馆",
+    "source": "搜狗图片检索（武强年画博物馆实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "wuqiang_nianhua_3.jpg",
+    "city": "衡水"
+  },
+  "wuqiang_yearprint": {
+    "name": "武强木版年画",
+    "source": "搜狗图片检索（武强木版年画实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "wuqiang_yearprint_8.jpg",
+    "city": "衡水"
+  },
+  "zhouwo_music": {
+    "name": "周窝音乐小镇",
+    "source": "搜狗图片检索（周窝音乐小镇实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "zhouwo_music_0.jpg",
+    "city": "衡水"
+  },
+  "hengshui_museum": {
+    "name": "衡水市博物馆",
+    "source": "搜狗图片检索（衡水市博物馆实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "hengshui_museum_4.jpg",
+    "city": "衡水"
+  },
+  "jingzhou_pagoda": {
+    "name": "景州塔",
+    "source": "搜狗图片检索（景州塔实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "jingzhou_pagoda_6.jpg",
+    "city": "衡水"
+  },
+  "jizhou_oldtown": {
+    "name": "冀州古城",
+    "source": "搜狗图片检索（冀州古城实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "jizhou_oldtown_8.jpg",
+    "city": "衡水"
+  },
+  "hengshui_neihua": {
+    "name": "衡水内画",
+    "source": "搜狗图片检索（衡水内画实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "hengshui_neihua_1.jpg",
+    "city": "衡水"
+  },
+  "laobaigan": {
+    "name": "衡水老白干",
+    "source": "搜狗图片检索（衡水老白干实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "laobaigan_4.jpg",
+    "city": "衡水"
+  },
+  "shenzhou_peach": {
+    "name": "深州蜜桃",
+    "source": "搜狗图片检索（深州蜜桃实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "shenzhou_peach_4.jpg",
+    "city": "衡水"
+  },
+  "wuyi_kouwan": {
+    "name": "武邑扣碗",
+    "source": "搜狗图片检索（武邑扣碗实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "wuyi_kouwan_0.jpg",
+    "city": "衡水"
+  },
+  "raoyang_doufunao": {
+    "name": "饶阳豆腐脑",
+    "source": "搜狗图片检索（饶阳豆腐脑实景）",
+    "license": "网络公开图片（搜狗图片检索）",
+    "artist": "景点实景",
+    "file": "raoyang_doufunao_1.jpg",
+    "city": "衡水"
   }
 }
