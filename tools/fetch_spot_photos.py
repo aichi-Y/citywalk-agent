@@ -112,6 +112,21 @@ SPOTS = [
     ("shaobing", "烧饼", None, None, "Shaobing bread"),
     ("shaoji", "烧鸡", None, None, "Chinese roasted chicken"),
     ("local_dish", "地方家常菜", None, None, "Chinese local dish"),
+    # ---------- 承德 ----------
+    ("bishu_shanzhuang", "避暑山庄", "避暑山庄", "Chengde Mountain Resort", "Chengde Mountain Resort"),
+    ("waibamiao", "外八庙", "外八庙", "Eight Outer Temples", "Eight Outer Temples Chengde"),
+    ("puning_temple", "普宁寺", "普宁寺", "Puning Temple", "Puning Temple Chengde"),
+    ("putuo_zongcheng", "普陀宗乘之庙·小布达拉宫", "普陀宗乘之庙", "Putuo Zongcheng Temple", "Putuo Zongcheng Temple"),
+    ("xumi_fushou", "须弥福寿之庙·班禅行宫", "须弥福寿之庙", "Xumi Fushou Temple", "Xumi Fushou Temple"),
+    ("qingchui_peak", "磬锤峰·棒槌山", "磬锤峰", None, "Qingchui Peak Chengde"),
+    ("jinshanling", "金山岭长城", "金山岭长城", "Jinshanling", "Jinshanling Great Wall"),
+    ("chengde_museum", "承德博物馆", None, None, "承德博物馆"),
+    ("rehe_spring", "热河泉", None, None, "热河泉 避暑山庄"),
+    ("wenjin_pavilion", "文津阁", None, None, "文津阁 避暑山庄"),
+    ("yanyu_tower", "烟雨楼", None, None, "烟雨楼 避暑山庄"),
+    ("shuangta_shan", "双塔山", None, None, "双塔山 承德"),
+    ("chengde_xingrenlu", "承德杏仁露", None, None, "杏仁露 承德"),
+    ("pingquan_yangtang", "平泉羊汤", None, None, "羊汤 承德"),
 ]
 
 BAD = ("map", "karte", "mapa", "logo", "diagram", "plan_", "stamp", "coin",
